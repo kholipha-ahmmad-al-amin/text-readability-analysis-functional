@@ -1,0 +1,7 @@
+{
+  "name": "text-readability-analysis-functional",
+  "title": "Text Readability Analysis Functional",
+  "description": "Calculates simple sentence and word length readability indicators.",
+  "kind": "python",
+  "index": 48
+}
